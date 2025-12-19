@@ -92,7 +92,7 @@ export const UIControls: React.FC<UIControlsProps> = ({
                {gesture === HandGesture.OPEN && <Hand size={16} />}
                {gesture === HandGesture.CLOSED && <div className="w-4 h-4 bg-current rounded-full" />}
                <span className="text-sm font-semibold tracking-wide">
-                 {gesture === HandGesture.NEUTRAL ? 'NEUTRAL / NO HAND' : gesture}
+                 {gesture === HandGesture.NEUTRAL ? 'WAITING' : gesture}
                </span>
             </div>
           </div>
