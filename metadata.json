@@ -1,0 +1,8 @@
+{
+  "name": "Nebula Hand Control",
+  "description": "A real-time interactive 3D particle system controlled by hand gestures using Gemini Live API. Open your hand to disperse particles, close it to condense them.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
